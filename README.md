@@ -11,6 +11,5 @@ Home, Sun, Moon, Earth, Mercury, Venus, Mars, Jupiter, Saturn, Uranus
 
 - `css/` - `style.css` for the shared window look, plus one theme file per page
 - `js/` - one script per page
-- `images/` - planet photos (NASA, ESA and Wikimedia Commons)
+- `images/` 
 
-Open `index.html` in a browser to view the site.
